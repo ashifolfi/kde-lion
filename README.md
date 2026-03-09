@@ -1,2 +1,7 @@
 # kde-lion
-KDE theme inspired by old macOS X Aqua designs
+KDE theme meant to mimic the style of old MacOS X Aqua
+
+## Plans
+- [ ] Aurorae (Window Decorations)
+- [ ] Plasma Style
+- [ ] KVantum Theme
